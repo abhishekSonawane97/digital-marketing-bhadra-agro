@@ -202,7 +202,7 @@ Until evidence is available, implementation, verification, results and learnings
 | Area | Documentation |
 |---|---|
 | Strategy & Research | [Overview](01-strategy-and-research/README.md) |
-| SEO | [Overview](02-seo/README.md) · [Keyword research](02-seo/keyword-research.md) · [On-page](02-seo/on-page-seo.md) · [Technical](02-seo/technical-seo.md) · [Off-page](02-seo/off-page-seo.md) · [Local](02-seo/local-seo.md) |
+| SEO | [Overview](02-seo/README.md) · [Keyword research](02-seo/keyword-research.md) · [Website architecture & keyword mapping](02-seo/website-architecture-and-keyword-mapping.md) · [On-page](02-seo/on-page-seo.md) · [Technical](02-seo/technical-seo.md) · [Off-page](02-seo/off-page-seo.md) · [Local](02-seo/local-seo.md) |
 | Paid Advertising | [Overview](03-paid-advertising/README.md) · [Google Ads](03-paid-advertising/google-ads.md) · [Google Ads decision](03-paid-advertising/google-ads-decision.md) · [Meta Ads](03-paid-advertising/meta-ads.md) · [Campaign optimization](03-paid-advertising/campaign-optimization.md) |
 | Social Media | [Overview](04-social-media/README.md) · [Content strategy](04-social-media/content-strategy.md) · [Content calendar](04-social-media/content-calendar.md) · [Community management](04-social-media/community-management.md) |
 | Website & Conversion | [Overview](05-website-conversion/README.md) · [Landing pages](05-website-conversion/landing-page-optimization.md) · [Enquiry form](05-website-conversion/enquiry-form.md) · [CRO](05-website-conversion/conversion-rate-optimization.md) |
