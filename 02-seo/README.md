@@ -1,22 +1,30 @@
 # SEO (Organic Search)
 
-**Status:** LEARNING
+**Status:** APPROVED CONTENT DRAFT — READY FOR WEBSITE IMPLEMENTATION
 
 SEO is the first learning and implementation area. Keyword research has been explored using Google Keyword Planner with Chhatrapati Sambhajinagar city as the selected location.
 
 ## Learning path
 1. [Keyword research](keyword-research.md)
 2. [Website architecture and keyword-to-page mapping](website-architecture-and-keyword-mapping.md)
-3. [On-page SEO](on-page-seo.md)
-4. [Technical SEO](technical-seo.md)
-5. [Off-page SEO](off-page-seo.md)
-6. [Local SEO](local-seo.md)
+3. [SEO page content — English, Marathi and Hindi](seo-page-content.md)
+4. [On-page SEO](on-page-seo.md)
+5. [Technical SEO](technical-seo.md)
+6. [Off-page SEO](off-page-seo.md)
+7. [Local SEO](local-seo.md)
 
-## Bhadra Agro Milk application
-Business positioning: **farm-fresh cow milk with daily home delivery across entire Aurangabad city from launch**.
+## Confirmed Bhadra Agro Milk facts
+- Raw, unpasteurized cow milk.
+- ₹68 per litre.
+- Morning and evening delivery preferences.
+- Target coverage: entire Aurangabad city (Chhatrapati Sambhajinagar).
+- Paid 3-day trial; total trial price and terms to be confirmed before booking.
+- Packaging not finalized; do not publish a packaging promise.
 
-The Keyword Planner exploration found low reported search-volume estimates for the tested milk and delivery phrases. This does not establish that local demand is absent. The recommended launch architecture is five focused pages: Home, Cow Milk, Home Delivery, Our Farm and Contact. Service-area and FAQ content should initially be integrated into relevant pages rather than creating thin standalone pages.
+## SEO direction
+The recommended launch architecture contains five focused pages: Home, Cow Milk, Home Delivery, Our Farm and Contact, each in English, Marathi and Hindi. Google Ads remains deferred based on the low reported Keyword Planner estimates for the tested local seed phrases. Organic SEO and local presence work continue.
 
-Google Ads remains deferred; organic SEO and local presence work will continue.
+## Publishing caution
+Raw milk can contain harmful microorganisms. Do not claim it is pasteurized, ready to drink, safer or healthier than pasteurized milk. Verify applicable FSSAI requirements for licensing, handling, labelling, transport and sale before launch. Do not publish unsupported farm, animal-care, testing, nutrition or certification claims.
 
-No SEO implementation, rankings, traffic or customer results are claimed.
+This repository documents the content plan and draft. It does not claim that the live website has been updated, indexed or achieved rankings, traffic or leads.
