@@ -1,39 +1,45 @@
 # Website Architecture and Keyword-to-Page Mapping
 
-**Status:** PROPOSED FOR APPROVAL  
+**Status:** APPROVED CONTENT PLAN — READY FOR WEBSITE IMPLEMENTATION  
 **Target geography:** Entire Aurangabad city (Chhatrapati Sambhajinagar), from launch  
-**Positioning:** Farm-fresh cow milk · Daily home delivery  
+**Positioning:** Raw, unpasteurized cow milk · Morning and evening home delivery  
 **Product scope:** Cow milk only
+
+## Confirmed business facts
+- Product: Raw, unpasteurized cow milk.
+- Delivery preference: Morning and evening.
+- Delivery geography: Entire Aurangabad city (Chhatrapati Sambhajinagar).
+- Public selling price: **₹68 per litre**.
+- Trial: Paid 3-day trial. The trial's total price and terms must be confirmed with the customer before booking.
+- Packaging: Not finalized. Do not promise a specific bottle, container, deposit or return arrangement.
 
 ## Principles
 - One distinct search intent and one primary keyword theme per page.
 - Do not create a separate page for every keyword variation.
-- City-wide delivery is the actual service coverage. Do not describe Ulkanagari as the only delivery area or create misleading neighbourhood pages.
+- State city-wide coverage consistently. Confirm operational availability for each enquiry.
 - Keep English, Marathi and Hindi versions with translated content, self-canonicals and reciprocal hreflang.
-- Local long-tail phrases below are intent-based targets, not verified volume claims.
+- Local long-tail phrases are intent-based targets, not verified volume claims.
+- Describe the product transparently as raw and unpasteurized. Do not imply it is pasteurized, ready-to-drink, safer or healthier than pasteurized milk.
+- Do not make unsupported claims about breed, feed, testing, fat/SNF, certifications, health benefits, additives, shelf life or storage.
 
 ## Recommended launch architecture
 
-Five focused pages are recommended. This separates customer intents without manufacturing thin content.
-
 | Page | Proposed path | Primary keyword target | Supporting themes | Intent |
 |---|---|---|---|---|
-| Home | / | cow milk in Aurangabad | farm fresh cow milk, Bhadra Agro Milk, daily milk home delivery | Commercial / transactional |
-| Cow Milk | /cow-milk/ | fresh cow milk | cow milk, farm fresh cow milk, cow milk price, cow milk in Chhatrapati Sambhajinagar | Commercial investigation |
-| Home Delivery | /milk-home-delivery/ | milk home delivery in Aurangabad | daily milk delivery, cow milk home delivery, daily cow milk delivery | Transactional |
-| Our Farm | /our-farm/ | farm fresh cow milk from our farm | our dairy farm, farm to home milk, how our milk is handled | Trust / supporting purchase |
-| Contact | /contact/ | Bhadra Agro Milk contact | cow milk enquiry, milk delivery enquiry, WhatsApp Bhadra Agro Milk | Navigational / transactional |
+| Home | / | cow milk in Aurangabad | raw cow milk, Bhadra Agro Milk, daily milk home delivery | Commercial / transactional |
+| Cow Milk | /cow-milk/ | raw cow milk in Aurangabad | cow milk, unpasteurized cow milk, cow milk price | Commercial investigation |
+| Home Delivery | /milk-home-delivery/ | milk home delivery in Aurangabad | daily milk delivery, cow milk home delivery | Transactional |
+| Our Farm | /our-farm/ | Bhadra Agro Milk | milk sourcing, milk handling, farm story | Trust / supporting purchase |
+| Contact | /contact/ | Bhadra Agro Milk contact | cow milk enquiry, milk delivery enquiry, WhatsApp | Navigational / transactional |
 
 ## Pages not recommended as separate launch URLs
-
-- **Service Areas:** Do not create a page just to repeat the city name. State city-wide service clearly on Home and Home Delivery. Reconsider only if useful area-specific details can be provided.
-- **How It Works:** Keep process details on Home Delivery or Our Farm unless there is enough unique factual material for a separate page.
-- **About Us:** Combine the family/business story with Our Farm.
-- **Pricing:** Put the current ₹65/litre price and paid three-day trial details on Cow Milk and Home Delivery. A separate price page is unnecessary at present.
-- **FAQ:** Add useful visible answers to relevant pages instead of creating a thin keyword page.
+- **Service Areas:** State city-wide coverage on Home and Home Delivery. Avoid thin neighbourhood pages.
+- **How It Works:** Keep process details on Home Delivery or Our Farm.
+- **About Us:** Combine the business story with Our Farm.
+- **Pricing:** Publish ₹68/litre on Home and Cow Milk. No separate price page is needed.
+- **FAQ:** Add useful visible answers to relevant pages rather than creating a thin keyword page.
 
 ## Keyword evidence and intent
-
 The city-targeted English Keyword Planner export previously documented:
 | Seed phrase | Average monthly searches recorded |
 |---|---:|
@@ -46,44 +52,38 @@ The city-targeted English Keyword Planner export previously documented:
 
 These are Keyword Planner estimates, not exact counts. Low or zero values do not prove no demand. Hindi and Marathi tests were reported lower than English, but exact figures are not documented here.
 
-The export supports the seed phrases above. It does not establish exact search volumes for the location-modified phrases in the mapping table. Those are relevance and intent hypotheses, not volume claims.
+The export does not establish exact search volumes for the location-modified phrases in the mapping table. Those are relevance and intent hypotheses, not volume claims.
 
 ## Page-level specifications
 
 ### Home /
 - Primary target: cow milk in Aurangabad
-- Supporting themes: farm fresh cow milk; Bhadra Agro Milk; daily milk home delivery
-- Purpose: Explain product, city-wide delivery, price and enquiry route immediately.
-- CTA: Enquire for daily milk delivery.
-- Avoid competing with the dedicated delivery page for every delivery phrase.
+- Purpose: Explain raw/unpasteurized product, ₹68/litre price, morning/evening delivery, city-wide coverage and enquiry route.
+- CTA: Enquire for milk delivery / Ask about the paid 3-day trial.
 
 ### Cow Milk /cow-milk/
-- Primary target: fresh cow milk
-- Supporting themes: cow milk; farm fresh cow milk; cow milk price; cow milk in Chhatrapati Sambhajinagar
-- Purpose: Explain product, source, handling, price and availability.
+- Primary target: raw cow milk in Aurangabad
+- Purpose: Explain product status transparently, price and enquiry route.
 - CTA: Enquire about cow milk.
-- Only make claims about breed, feed, testing, fat/SNF, pasteurization, additives, certifications or health benefits when substantiated.
+- Include appropriate food-safety wording. Never describe raw milk as ready to drink or safer/healthier than pasteurized milk.
 
 ### Home Delivery /milk-home-delivery/
 - Primary target: milk home delivery in Aurangabad
-- Supporting themes: daily milk delivery; cow milk home delivery; daily cow milk delivery
-- Purpose: Explain city-wide coverage, schedule, enquiry/order process, daily quantity options, price and paid three-day trial.
-- CTA: Check delivery and enquire.
-- Confirm timings, payment, packaging and trial terms before publishing specifics.
+- Purpose: Explain city-wide coverage, morning/evening delivery preferences, enquiry process, ₹68/litre price and paid 3-day trial.
+- CTA: Check delivery / Enquire.
+- Do not promise a specific delivery time window until confirmed.
 
 ### Our Farm /our-farm/
-- Primary target: farm fresh cow milk from our farm
-- Supporting themes: our dairy farm; farm to home milk; how our milk is handled
-- Purpose: Build trust with genuine farm information, people, animal care and actual milk-handling process.
+- Primary target: Bhadra Agro Milk
+- Purpose: Build trust with genuine farm/sourcing information and the actual milk-handling process.
 - CTA: Learn about the milk / enquire.
-- Use original farm photos and verified details. Do not use generic stock imagery as evidence of the actual farm.
+- Add only verified farm facts and original photographs. Do not invent farm practices or sourcing claims.
 
 ### Contact /contact/
 - Primary target: Bhadra Agro Milk contact
-- Supporting themes: cow milk enquiry; milk delivery enquiry; WhatsApp Bhadra Agro Milk
-- Purpose: Make phone, WhatsApp, enquiry form and coverage easy to find.
-- CTA: Submit enquiry / WhatsApp.
-- Preserve the existing form's Apps Script integration. It currently collects name, mobile number, delivery address and daily quantity; test it after migration.
+- Purpose: Make phone, WhatsApp and enquiry form easy to find.
+- Suggested fields: name, mobile, address/locality, daily quantity, morning/evening preference, trial interest.
+- Preserve and test the existing Apps Script form integration.
 
 ## Language URL structure
 
@@ -95,7 +95,7 @@ The export supports the seed phrases above. It does not establish exact search v
 | /our-farm/ | /mr/our-farm/ | /hi/our-farm/ |
 | /contact/ | /mr/contact/ | /hi/contact/ |
 
-These are proposed slugs. Localized Marathi/Hindi slugs can be considered if the static deployment supports them cleanly. Every language version needs genuinely translated content, correct self-canonical, reciprocal hreflang, language navigation and sitemap inclusion.
+Every language version needs genuinely translated content, correct self-canonical, reciprocal hreflang, language navigation and sitemap inclusion.
 
 ## Internal linking
 - Home links to Cow Milk, Home Delivery, Our Farm and Contact.
@@ -105,14 +105,13 @@ These are proposed slugs. Localized Marathi/Hindi slugs can be considered if the
 - Contact links back to relevant product and delivery information.
 - Use natural descriptive anchors; avoid repetitive exact-match anchors.
 
-## Before writing final copy, confirm
-- Actual daily delivery timings and whether delivery is every day.
-- Whether ₹65/litre remains the launch price.
-- Exact paid three-day trial terms and eligibility.
-- Whether milk is raw or pasteurized and what storage instructions should be stated.
-- Packaging type, bottle deposit/return policy and payment options.
-- Verifiable farm details and original photographs.
-- Whether every city address/PIN code is serviceable from day one or operational exclusions apply.
+## Content and compliance notes
+- Price is ₹68/litre. Keep it consistent across all language pages and enquiry responses.
+- The paid 3-day trial is available to enquire about; confirm total trial price, delivery charges (if any), eligibility and terms before booking.
+- Packaging is not finalized. Do not state bottle material, bottle size, deposit, return policy or packaging type.
+- Raw milk can contain harmful microorganisms. Do not claim it is safe to drink without treatment or that it is safer/healthier than pasteurized milk. Follow applicable FSSAI requirements for licensing, handling, labelling, transport and sale.
+- Do not make unsupported claims about breed, feed, testing, fat/SNF, certifications, health benefits, additives or shelf life.
+- Do not publish exact delivery time windows until operationally confirmed.
 
 ## Approval status
-This five-page architecture and keyword assignment is a recommended draft, not yet approved final copy. Exact search volumes for local long-tail phrases remain unverified. Do not publish unsupported product claims.
+The five-page architecture and confirmed commercial facts are approved for content implementation. Full page copy is maintained in [SEO page content — English, Marathi and Hindi](seo-page-content.md). This is an approved content draft, not confirmation that the live website has been updated.
